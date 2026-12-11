@@ -6,7 +6,7 @@ Dystopiq builds post-quantum hybrid smart accounts (ECDSA + ML-DSA-44, NIST FIPS
 
 | Repository | What It Proves |
 | --- | --- |
-| [dystopiq-quantum/dystopiq](https://github.com/dystopiq-quantum/dystopiq) | Full protocol (Foundry contracts + `@dystopiq/sdk`) with 44 contract tests and local Anvil deploy + SDK end-to-end tests in CI (`v0.2.0`). |
+| [dystopiq-quantum/dystopiq](https://github.com/dystopiq-quantum/dystopiq) | Full protocol live on Elysium Mainnet (Chain ID 99901, `v0.3.0`) with 44 contract tests, Anvil deploy + SDK end-to-end tests in CI, and verified deployment addresses. |
 | [dystopiq-quantum/mldsa-evm](https://github.com/dystopiq-quantum/mldsa-evm) | Standalone EVM ML-DSA-44 verifier and SHAKE128/256 with NIST ACVP FIPS 204 conformance, FIPS 202 vectors, differential fuzzing against `@noble/post-quantum`, and CI gas benchmarks. |
 | [dystopiq-quantum/dystopiq-security](https://github.com/dystopiq-quantum/dystopiq-security) | Threat model, formal account invariants, stateful Foundry invariant tests (5/5 passing in CI), and Slither static analysis report + triage. |
 | [dystopiq-quantum/quantum-exposure](https://github.com/dystopiq-quantum/quantum-exposure) | Reproducible EVM RPC scanner measuring addresses with exposed secp256k1 public keys and their current native balances, with checkpoint/resume tests in CI. |
